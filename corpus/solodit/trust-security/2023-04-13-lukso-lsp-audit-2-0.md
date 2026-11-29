@@ -2,7 +2,7 @@
 affected_contracts: []
 derives_from: []
 id: solodit-trust-security-2023-04-13-lukso-lsp-audit-2-0
-ingested_at: '2026-11-22T12:49:27Z'
+ingested_at: '2026-11-29T13:42:41Z'
 protocol_category: []
 published_at: '2023-04-13T00:00:00Z'
 related_swc: []

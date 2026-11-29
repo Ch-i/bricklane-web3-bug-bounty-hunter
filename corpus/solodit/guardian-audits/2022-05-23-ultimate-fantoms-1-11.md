@@ -2,7 +2,7 @@
 affected_contracts: []
 derives_from: []
 id: solodit-guardian-audits-2022-05-23-ultimate-fantoms-1-11
-ingested_at: '2026-11-22T12:49:27Z'
+ingested_at: '2026-11-29T13:42:41Z'
 protocol_category: []
 published_at: '2022-05-23T00:00:00Z'
 related_swc: []
