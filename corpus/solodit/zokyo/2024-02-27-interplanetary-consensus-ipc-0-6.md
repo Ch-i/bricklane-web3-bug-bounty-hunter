@@ -2,7 +2,7 @@
 affected_contracts: []
 derives_from: []
 id: solodit-zokyo-2024-02-27-interplanetary-consensus-ipc-0-6
-ingested_at: '2026-11-29T13:42:41Z'
+ingested_at: '2026-12-06T13:51:46Z'
 protocol_category: []
 published_at: '2024-02-27T00:00:00Z'
 related_swc: []

@@ -2,7 +2,7 @@
 affected_contracts: []
 derives_from: []
 id: solodit-recon-audits-2025-03-23-quill-finance-report-1-8
-ingested_at: '2026-11-29T13:42:41Z'
+ingested_at: '2026-12-06T13:51:46Z'
 protocol_category: []
 published_at: '2025-03-23T00:00:00Z'
 related_swc: []

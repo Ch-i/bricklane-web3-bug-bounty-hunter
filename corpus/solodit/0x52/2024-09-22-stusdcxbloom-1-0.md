@@ -2,7 +2,7 @@
 affected_contracts: []
 derives_from: []
 id: solodit-0x52-2024-09-22-stusdcxbloom-1-0
-ingested_at: '2026-11-29T13:42:41Z'
+ingested_at: '2026-12-06T13:51:46Z'
 protocol_category: []
 published_at: '2024-09-22T00:00:00Z'
 related_swc: []
