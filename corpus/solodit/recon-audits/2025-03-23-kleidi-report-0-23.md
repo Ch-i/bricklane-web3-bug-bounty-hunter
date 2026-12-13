@@ -2,7 +2,7 @@
 affected_contracts: []
 derives_from: []
 id: solodit-recon-audits-2025-03-23-kleidi-report-0-23
-ingested_at: '2026-12-06T13:51:46Z'
+ingested_at: '2026-12-13T19:24:54Z'
 protocol_category: []
 published_at: '2025-03-23T00:00:00Z'
 related_swc: []
