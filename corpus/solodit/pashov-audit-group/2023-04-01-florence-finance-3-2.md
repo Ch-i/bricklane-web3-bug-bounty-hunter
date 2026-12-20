@@ -2,7 +2,7 @@
 affected_contracts: []
 derives_from: []
 id: solodit-pashov-audit-group-2023-04-01-florence-finance-3-2
-ingested_at: '2026-12-13T19:24:54Z'
+ingested_at: '2026-12-20T10:21:59Z'
 protocol_category: []
 published_at: '2023-04-01T00:00:00Z'
 related_swc: []
